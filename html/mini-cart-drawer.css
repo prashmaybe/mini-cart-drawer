@@ -1,0 +1,36 @@
+/* Boodoo Mini Cart Drawer — Minimal custom CSS.
+ * Layout, card, badges, buttons, progress bar, spacing, and typography
+ * use native Boodoo framework classes and var(--boodoo-*) tokens.
+ */
+
+.boodoo-mini-cart {
+  max-width: 26rem;
+}
+
+.boodoo-mini-cart__thumb {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.boodoo-mini-cart__upsell-thumb {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.boodoo-mini-cart__progress {
+  height: 0.375rem;
+}
+
+.boodoo-mini-cart__progress-bar {
+  width: 45%;
+  background: linear-gradient(90deg, #9f4a54 0%, #d89b72 100%);
+}
+
+.boodoo-mini-cart__qty {
+  width: 2rem;
+  text-align: center;
+}

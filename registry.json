@@ -1,0 +1,50 @@
+{
+  "slug": "mini-cart-drawer",
+  "name": "mini-cart-drawer",
+  "title": "Mini Cart Drawer",
+  "version": "1.0.0",
+  "minBoodooVersion": "1.0.0",
+  "maxBoodooVersion": "1.4.7",
+  "description": "E-commerce slide-over cart drawer with free shipping progress bar, quantity steppers, upsell carousel card, and checkout footer built with Boodoo components.",
+  "layer": "organism",
+  "platforms": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "stacks": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "dependencies": {},
+  "preview": "preview/index.html",
+  "repoUrl": "https://github.com/prashmaybe/mini-cart-drawer",
+  "repository": "https://github.com/prashmaybe/mini-cart-drawer",
+  "files": [
+    "html/mini-cart-drawer.css",
+    "html/mini-cart-drawer.html",
+    "js/mini-cart-drawer.js",
+    "react/MiniCartDrawer.tsx",
+    "vue/MiniCartDrawer.vue",
+    "react-native/MiniCartDrawer.tsx",
+    "preview/index.html"
+  ],
+  "variants": {
+    "default": {
+      "description": "Cart drawer with shipping threshold bar, line items, upsell card, and checkout footer",
+      "files": [
+        "html/mini-cart-drawer.css",
+        "html/mini-cart-drawer.html",
+        "js/mini-cart-drawer.js",
+        "react/MiniCartDrawer.tsx",
+        "vue/MiniCartDrawer.vue",
+        "react-native/MiniCartDrawer.tsx"
+      ]
+    }
+  }
+}
